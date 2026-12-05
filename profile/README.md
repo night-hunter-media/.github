@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/banner.png" alt="Night Hunter Media" width="100%">
+</p>
+
 # Night Hunter Media
 
 The official development hub for **[@N8HNTR](https://youtube.com/@N8HNTR)** — home to our creator media profile, custom gaming utilities, and community automation tools.
